@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="游戏界面试映台：从这里另开「雨点合奏的触屏排练」，并检验热区对照材料与交付结算报告。" />
+  <title>游戏界面试映台 · 雨点合奏的触屏排练</title>
+  <link rel="stylesheet" href="booth.css" />
+</head>
+<body>
+  <div class="booth-shell">
+    <header class="booth-header">
+      <div class="booth-logo" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="46" height="46">
+          <rect x="3" y="8" width="42" height="30" rx="7" fill="none" stroke="#38bdf8" stroke-width="2.4"/>
+          <path d="M14 38h20M24 38v5" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24 13c2.6 3.4 4.8 6 4.8 8.6a4.8 4.8 0 1 1-9.6 0C19.2 19 21.4 16.4 24 13z" fill="#fbbf24"/>
+          <circle cx="14" cy="20" r="2" fill="#34d399"/>
+          <circle cx="34" cy="24" r="2" fill="#fb7185"/>
+        </svg>
+      </div>
+      <div class="booth-heading">
+        <h1 data-testid="booth-title">游戏界面试映台</h1>
+        <p class="booth-sub">Game Interface Screening Booth · 触屏游戏试映 / 材料对照 / 交付核验</p>
+      </div>
+      <nav class="booth-nav">
+        <a href="#entries">试映条目</a>
+        <a href="#check">交付核验</a>
+        <a href="reference/index.html">热区对照件</a>
+      </nav>
+    </header>
+
+    <section class="booth-hero">
+      <div class="hero-text">
+        <span class="hero-kicker">本次另开试映</span>
+        <h2>「雨点合奏的触屏排练」</h2>
+        <p>
+          把触屏做成<b>两人一台的雨声乐器</b>：边缘握屏长按与持续按住的雨钹，前半拍触迹相同；
+          在「允许漏起音」与「允许误打断」两份排练契约之间中途切换，交换左右手与乐器分工，
+          试听观众端录下的两个声部，再由预留的<b>脚踏拍口</b>复核真正的入拍点。
+          支持在触屏热区中隐去参照答案，并回到本试映台检验交付材料。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-xl" href="rain-rehearsal/index.html" data-testid="entry-rain-rehearsal">
+            ▶ 另开「雨点合奏的触屏排练」
+          </a>
+          <a class="btn btn-ghost btn-xl" href="rain-rehearsal/index.html?hideAnswers=1" data-testid="open-rain-hidden">
+            以隐去答案模式进入
+          </a>
+        </div>
+      </div>
+      <div class="hero-rain" aria-hidden="true">
+        <span class="hr-drop" style="left:12%;animation-delay:0s"></span>
+        <span class="hr-drop" style="left:26%;animation-delay:.5s"></span>
+        <span class="hr-drop" style="left:41%;animation-delay:1.1s"></span>
+        <span class="hr-drop" style="left:58%;animation-delay:.25s"></span>
+        <span class="hr-drop" style="left:73%;animation-delay:.8s"></span>
+        <span class="hr-drop" style="left:88%;animation-delay:1.4s"></span>
+        <div class="hero-card-mini">
+          <div class="hcm-row"><i class="hcm-dot" style="background:#38bdf8"></i> 声部一 · 雨滴鼓</div>
+          <div class="hcm-row"><i class="hcm-dot" style="background:#fbbf24"></i> 声部二 · 雨钹</div>
+          <div class="hcm-row"><i class="hcm-dot" style="background:#34d399"></i> 脚踏拍口复核</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="entries" class="entries-grid" data-testid="entries-grid">
+      <article class="entry-card entry-featured" data-testid="entry-card-rain">
+        <div class="entry-tag">主试映 · 可操作</div>
+        <h3 data-testid="entry-rain-rehearsal-title">雨点合奏的触屏排练</h3>
+        <p>两人一台的雨声乐器。共触区后半拍手势仲裁、双契约中途切换、左右手/乐器分工交换、两声部录制回放、脚踏拍点复核与完整结算。</p>
+        <ul class="entry-meta">
+          <li>Pointer Events 多点触控 + 鼠标 / 键盘等价操作</li>
+          <li>WebAudio 实时合成雨声乐器</li>
+          <li>结算报告记录材料指纹、契约分段、调换与洗牌种子</li>
+        </ul>
+        <div class="entry-actions">
+          <a class="btn btn-primary" href="rain-rehearsal/index.html" data-testid="entry-rain-rehearsal">进入排练</a>
+          <a class="btn btn-ghost" href="rain-rehearsal/index.html?hideAnswers=1">隐去参照答案</a>
+        </div>
+      </article>
+
+      <article class="entry-card" data-testid="entry-card-reference">
+        <div class="entry-tag tag-violet">对照件 · 材料</div>
+        <h3>触屏热区对照件</h3>
+        <p>为触屏热区准备的对照材料：归一化几何、触迹前半拍特征、后半拍判据与参照答案；支持 v1 右缘共触版 / v2 左缘共触版叠加对照。</p>
+        <ul class="entry-meta">
+          <li><code>rain-rehearsal/materials/rain-hotzones.v1.json</code></li>
+          <li><code>rain-rehearsal/materials/rain-hotzones.v2.json</code></li>
+          <li>交付者可回看排练实际使用了哪份材料</li>
+        </ul>
+        <div class="entry-actions">
+          <a class="btn btn-amber" href="reference/index.html" data-testid="entry-hotzone-reference">打开对照件</a>
+        </div>
+      </article>
+
+      <article class="entry-card" data-testid="entry-card-check">
+        <div class="entry-tag tag-teal">检验 · 交付</div>
+        <h3>交付核验台</h3>
+        <p>读取排练完成后写入的结算报告（本机存储 / 内嵌试映窗回传 / 导入 JSON），核对所用热区材料与指纹，并可从本台直接以隐去答案模式复检。</p>
+        <div class="entry-actions">
+          <a class="btn btn-teal" href="#check" data-testid="entry-goto-check">前往核验</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="check" class="check-section" data-testid="booth-check">
+      <div class="section-title-row">
+        <h2>交付核验：雨点合奏的触屏排练用过哪份材料</h2>
+        <p>排练走完结算后会自动留存最近一份报告；也可以在下方内嵌试映窗里直接开演，完成后报告自动回传到本台。</p>
+      </div>
+
+      <div class="check-grid">
+        <article class="panel check-panel" data-testid="booth-report-panel">
+          <h3>最近一次排练报告</h3>
+          <div class="check-actions">
+            <button type="button" class="btn btn-teal btn-small" id="booth-refresh-report" data-testid="booth-refresh-report">读取本机报告</button>
+            <label class="btn btn-ghost btn-small file-label">
+              导入报告 JSON
+              <input type="file" id="booth-import-report" accept="application/json,.json" data-testid="booth-import-report" hidden />
+            </label>
+            <button type="button" class="btn btn-ghost btn-small" id="booth-clear-report" data-testid="booth-clear-report">清除本机记录</button>
+          </div>
+          <div id="booth-report-detail" class="report-detail" data-testid="booth-report-detail">
+            <p class="empty-hint" id="booth-report-empty" data-testid="booth-report-empty">
+              尚未读到排练报告。请先从上方「进入排练」走完全程并完成结算，再回到本台点击「读取本机报告」；
+              或在右侧内嵌试映窗中开演。
+            </p>
+          </div>
+        </article>
+
+        <article class="panel check-panel" data-testid="booth-material-panel">
+          <h3>热区材料对照与指纹核验</h3>
+          <div id="booth-material-list" class="material-check-list" data-testid="booth-material-list">
+            <p class="empty-hint">正在装载材料清单…</p>
+          </div>
+          <div class="check-links">
+            <a class="btn btn-amber btn-small" href="reference/index.html" target="_blank" rel="noopener">打开热区对照件</a>
+            <a class="btn btn-ghost btn-small" href="rain-rehearsal/index.html?material=rain-hotzones.v1">用 v1 材料开演</a>
+            <a class="btn btn-ghost btn-small" href="rain-rehearsal/index.html?material=rain-hotzones.v2">用 v2 材料开演</a>
+          </div>
+        </article>
+      </div>
+
+      <article class="panel iframe-panel" data-testid="booth-iframe-panel">
+        <div class="iframe-head">
+          <h3>试映台内嵌检验窗</h3>
+          <div class="iframe-controls">
+            <label class="mini-switch"><input type="checkbox" id="iframe-hide-answers" data-testid="iframe-hide-answers" /> 热区隐去参照答案</label>
+            <button type="button" class="btn btn-teal btn-small" id="iframe-open" data-testid="iframe-open">在窗内打开排练</button>
+            <a class="btn btn-ghost btn-small" id="iframe-newtab" href="rain-rehearsal/index.html" target="_blank" rel="noopener">新标签打开</a>
+          </div>
+        </div>
+        <div class="iframe-frame" id="iframe-frame" data-testid="booth-iframe-frame">
+          <div class="iframe-placeholder" id="iframe-placeholder">点击「在窗内打开排练」，可在不离开试映台的情况下检验完整流程；完成结算后报告会自动出现在左侧。</div>
+        </div>
+      </article>
+    </section>
+
+    <section class="flow-section">
+      <h2>建议试映全程（与交付脚本一致）</h2>
+      <ol class="flow-steps">
+        <li><b>另开条目</b><span>从本台进入「雨点合奏的触屏排练」，确认材料与热区对照件一致。</span></li>
+        <li><b>调换人</b><span>点击「交换左右手与乐器分工」，页面读回标题「雨点合奏的触屏排练」并朗读。</span></li>
+        <li><b>打乱出场</b><span>重新打乱四段雨景的出现前后（记录 seed 与顺序）。</span></li>
+        <li><b>走完全程</b><span>开始合奏；中途把契约从「允许漏起音」切到「允许误打断」，完成共触区两类触迹。</span></li>
+        <li><b>复核与试听</b><span>每拍踩脚踏拍口（或 F），结算后查看脚踏真拍复核，试听观众端两个声部。</span></li>
+        <li><b>回台检验</b><span>在热区隐去参照答案后复检，回本台读取报告，核对所用对照材料。</span></li>
+      </ol>
+    </section>
+
+    <footer class="booth-footer">
+      <span>游戏界面试映台 · 本地静态试映环境（无外部依赖）</span>
+      <span>材料：<code>rain-rehearsal/materials/*.json</code> ｜ 对照件：<code>reference/index.html</code></span>
+    </footer>
+  </div>
+
+  <script src="rain-rehearsal/materials/rain-hotzones.v1.js"></script>
+  <script src="rain-rehearsal/materials/rain-hotzones.v2.js"></script>
+  <script src="rain-rehearsal/engine.js"></script>
+  <script src="booth.js"></script>
+</body>
+</html>

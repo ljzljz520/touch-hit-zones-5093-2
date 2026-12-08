@@ -1,0 +1,18 @@
+{
+  "name": "rain-rehearsal-booth",
+  "version": "1.0.0",
+  "description": "游戏界面试映台 · 雨点合奏的触屏排练（零运行时依赖静态应用 + Playwright 核验）",
+  "private": true,
+  "scripts": {
+    "serve": "python3 -m http.server 8123 --directory .",
+    "build:materials": "node tools/build-material-embed.cjs",
+    "verify": "node tools/verify-engine.cjs",
+    "smoke": "node tools/browser-smoke.mjs"
+  },
+  "keywords": [],
+  "author": "solo-manager",
+  "license": "ISC",
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

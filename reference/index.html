@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>触屏热区对照件 · 雨点合奏的触屏排练</title>
+  <link rel="stylesheet" href="compare.css" />
+</head>
+<body>
+  <div class="cmp-shell">
+    <header class="cmp-header">
+      <a class="back-link" href="../index.html" data-testid="reference-back-booth">← 游戏界面试映台</a>
+      <h1 data-testid="reference-title">触屏热区对照件</h1>
+      <span class="cmp-sub">雨点合奏的触屏排练 · 热区几何 / 触迹判据 / 参照答案</span>
+    </header>
+
+    <div class="cmp-toolbar panel">
+      <div class="material-tabs" id="material-tabs" data-testid="material-tabs"></div>
+      <div class="cmp-toggles">
+        <label class="switch-label"><input type="checkbox" id="toggle-answers" data-testid="toggle-answers" checked /><span class="switch-track"><span class="switch-thumb"></span></span><span>显示参照答案</span></label>
+        <label class="switch-label"><input type="checkbox" id="toggle-overlap" checked /><span class="switch-track"><span class="switch-thumb"></span></span><span>高亮共触区</span></label>
+        <label class="switch-label"><input type="checkbox" id="toggle-compare" data-testid="toggle-compare" /><span class="switch-track"><span class="switch-thumb"></span></span><span>叠加另一份材料对照</span></label>
+      </div>
+      <a class="btn btn-primary btn-small" id="open-in-rehearsal" href="../rain-rehearsal/index.html">用该材料进入排练 →</a>
+    </div>
+
+    <div class="cmp-grid">
+      <section class="panel map-panel">
+        <h2>屏幕热区地图（设计稿 1280 × 720，归一化坐标）</h2>
+        <div class="svg-wrap" id="svg-wrap" data-testid="hotzone-svg-wrap"></div>
+        <div class="legend" id="legend" data-testid="hotzone-legend"></div>
+        <div class="map-foot" id="map-foot"></div>
+      </section>
+
+      <section class="panel table-panel">
+        <h2>热区对照明细表</h2>
+        <div class="zone-table-wrap">
+          <table class="zone-table" data-testid="zone-table">
+            <thead>
+              <tr><th>热区</th><th>几何 rect (x,y,w,h)</th><th>触迹 / 后半拍判据</th><th class="answer-col">参照答案</th></tr>
+            </thead>
+            <tbody id="zone-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <section class="panel diff-panel" id="diff-panel" data-testid="material-diff-panel">
+      <h2>两份材料几何对照（v1 右缘共触 vs v2 左缘共触）</h2>
+      <div id="diff-table" class="diff-table"></div>
+    </section>
+
+    <section class="panel provenance-panel">
+      <h2>材料出处与交付回看</h2>
+      <p class="prov-line">
+        本对照件由 <code>rain-rehearsal/materials/rain-hotzones.v1.json</code> 与
+        <code>rain-hotzones.v2.json</code> 驱动；排练页通过同一材料清单渲染热区，
+        每次结算报告记录 <code>materialKey / version / fnv1a 指纹</code>。
+        交付者在<a href="../index.html#check">游戏界面试映台 · 交付核验台</a>读取报告，即可回看「雨点合奏的触屏排练」实际用过哪份材料。
+      </p>
+      <div class="prov-cards" id="prov-cards"></div>
+    </section>
+
+    <footer class="cmp-footer">
+      <span>游戏界面试映台 / 雨点合奏的触屏排练 —— 触屏热区对照件</span>
+      <span>对照件与排练共用同一材料 JSON，杜绝两份图纸漂移</span>
+    </footer>
+  </div>
+
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="../rain-rehearsal/materials/rain-hotzones.v1.js"></script>
+  <script src="../rain-rehearsal/materials/rain-hotzones.v2.js"></script>
+  <script src="../rain-rehearsal/engine.js"></script>
+  <script src="compare.js"></script>
+</body>
+</html>

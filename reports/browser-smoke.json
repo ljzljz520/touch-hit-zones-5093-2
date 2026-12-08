@@ -1,0 +1,320 @@
+{
+  "generatedAt": "2026-12-08T02:35:13.805Z",
+  "base": "http://127.0.0.1:8123",
+  "total": 61,
+  "passed": 61,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "试映台标题",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "主入口指向排练页",
+      "ok": true,
+      "extra": "rain-rehearsal/index.html"
+    },
+    {
+      "name": "试映台列出两份材料指纹卡",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "准备页读回标题逐字正确",
+      "ok": true,
+      "extra": "雨点合奏的触屏排练"
+    },
+    {
+      "name": "P1 默认负责雨滴鼓",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "P2 默认负责雨钹",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "调换人后读回 exact 标题",
+      "ok": true,
+      "extra": "雨点合奏的触屏排练"
+    },
+    {
+      "name": "调换后 P1 负责雨钹",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "调换后 P2 负责雨滴鼓",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "setup 阶段调换记录 1 条",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "seed=42 打乱顺序与引擎核验一致",
+      "ok": true,
+      "extra": [
+        "sec-chu-yu",
+        "sec-yu-xie",
+        "sec-zhou-yu",
+        "sec-yu-lian"
+      ]
+    },
+    {
+      "name": "出场队列 4 段且首段为初雨",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "seed 文本显示 42",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "勾选隐去答案后 .answer-tag 计算 display=none",
+      "ok": true,
+      "extra": "none"
+    },
+    {
+      "name": "切到 v2 后共触区贴左缘（left≈0.5%）",
+      "ok": true,
+      "extra": "0.5%"
+    },
+    {
+      "name": "切回 v1 后共触区贴右缘（left=95.5%）",
+      "ok": true,
+      "extra": "95.5%"
+    },
+    {
+      "name": "自动示范在 12–20s 内走完并进入结算",
+      "ok": true,
+      "extra": "12449ms"
+    },
+    {
+      "name": "报告标题",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "浏览器全程总分 99 / S",
+      "ok": true,
+      "extra": "99/S"
+    },
+    {
+      "name": "19 拍点 / 20 音头",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "误触 1 / 误打断 1 / 豁免 2 / 半拍 1",
+      "ok": true,
+      "extra": "{\"cues\":19,\"perfect\":18,\"good\":0,\"halfbeat\":1,\"off\":0,\"missed\":0,\"matched\":19,\"stray\":0,\"falseAttack\":1,\"interrupt\":1,\"waivedEvents\":2,\"traces\":21,\"ambiguousTraces\":3,\"gripResolved\":2}"
+    },
+    {
+      "name": "脚踏 16 拍回归成立",
+      "ok": true,
+      "extra": "{\"v\":true,\"c\":16}"
+    },
+    {
+      "name": "契约两段 L→I",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "开局调换被带入报告 setupSwaps=1",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "调换后雨钹轨道归属 P1",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "两声部事件数 15 鼓 / 5 钹",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "报告材料指纹与当前 v1 文件一致",
+      "ok": true,
+      "extra": "51f112e4 vs 51f112e4"
+    },
+    {
+      "name": "报告已写入 localStorage（供试映台读取）",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "结算页等级徽章 S",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "契约分解两行",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "时间线 19 行",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "共触仲裁日志 3 条",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "脚踏卡片显示复核成立",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "观众回放两条泳道",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "两声部回放进度真实推进",
+      "ok": true,
+      "extra": "4% / 0.5s"
+    },
+    {
+      "name": "WebAudio 上下文 running（真实发声链路）",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "单声部静音生效",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "脚踏重新复核后仍 16 拍成立",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "导出 JSON 报告合法且含指纹",
+      "ok": true,
+      "extra": "雨点合奏的触屏排练-结算报告-RR-uniyeuy6dvn.json"
+    },
+    {
+      "name": "真实鼠标点按雨滴鼓 → 引擎立即录入鼓音头",
+      "ok": true,
+      "extra": "{\"n\":1,\"cls\":\"drum\"}"
+    },
+    {
+      "name": "真实拖曳经 DOM Pointer Events 路由 → 后半拍仲裁为雨钹并迟录",
+      "ok": true,
+      "extra": "{\"cls\":\"cymbal\",\"drift\":0.055,\"wait\":1}"
+    },
+    {
+      "name": "F 键与脚踏拍口都进入脚踏回归序列（3 拍）",
+      "ok": true,
+      "extra": "3"
+    },
+    {
+      "name": "真实输入轮无未捕获页面错误",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "试映台自动读到最近报告（99 / v1）",
+      "ok": true,
+      "extra": "读回：雨点合奏的触屏排练S 级99允许漏起音 · 第0.0拍起允许误打断 · 第8.0拍起脚踏复核分 99脚踏已复核 · 16 拍右缘共触版 · 雨钹热区对照材料所用对照材料rain-hotzones.v1 / 1.0.0材料版本51f11"
+    },
+    {
+      "name": "试映台显示材料指纹一致核验",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "手动刷新报告仍在",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "文件导入报告并核验来源标注",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "内嵌窗默认不隐答案（hideAnswers=0）",
+      "ok": true,
+      "extra": "rain-rehearsal/index.html?embed=1&hideAnswers=0"
+    },
+    {
+      "name": "内嵌窗答案可见",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "内嵌窗 hideAnswers=1 时热区答案隐去",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "内嵌窗全程结算后 postMessage 回传并渲染 99 分",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "对照件 SVG 地图渲染",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "明细表 8 个热区行",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "出处卡 2 份材料",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "切换 v2 后地图脚注为左缘共触",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "对照叠加 8 个 v1 虚线几何框",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "v1/v2 差异表 8 个热区行（data-testid）",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "差异表共 9 行（材料级 + 8 热区）",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "对照件关闭答案开关后答案隐藏",
+      "ok": true,
+      "extra": "none"
+    },
+    {
+      "name": "对照件 ?hideAnswers=1 首屏即隐去参考答案",
+      "ok": true,
+      "extra": "none"
+    },
+    {
+      "name": "主页面无未捕获脚本错误",
+      "ok": true,
+      "extra": ""
+    }
+  ],
+  "consoleErrors": []
+}
